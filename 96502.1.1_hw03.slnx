@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="ex01/ex01.csproj" />
+  <Project Path="ex02-05/ex02-05.csproj" />
+  <Project Path="ex06/ex06.csproj" />
+</Solution>
